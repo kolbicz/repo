@@ -25,8 +25,8 @@
 </ul>
 <p>Changes apply without a respring wherever SpringBoard allows it.</p></section>
 <h2>Information</h2>
-<section class="card table"><div class="row"><span>Version</span><span>1.5.1</span></div>
-<div class="row"><span>Released</span><span>2026-11-20</span></div>
+<section class="card table"><div class="row"><span>Version</span><span>1.5.2</span></div>
+<div class="row"><span>Released</span><span>2026-12-07</span></div>
 <div class="row"><span>Compatibility</span><span>iOS and iPadOS 15+</span></div>
 <div class="row"><span>Jailbreaks</span><span>Rootless, Roothide</span></div>
 <div class="row"><span>Developer</span><span>Christoph Kolbicz</span></div></section>
@@ -35,7 +35,13 @@
 <a href="https://github.com/kolbicz/SBTweaker/issues">Report a Problem</a>
 <a href="https://x.com/_kolbicz">Follow @_kolbicz on X</a>
 </section>
-<h2>Changelog</h2><section class="release"><h3>1.5.1 <span class="muted">2026-11-20</span></h3><ul>
+<h2>Changelog</h2><section class="release"><h3>1.5.2 <span class="muted">2026-12-07</span></h3><ul>
+<li><strong>Fast Keyboard:</strong> a new switch under Transitions, with its own duration (0.01–1.00 s, default 0.01 = instant). The keyboard slides in and out at that speed in every app, together with whatever the app moves along with it, such as the input bar in WhatsApp or Messages. Dragging the keyboard away still follows your finger.</li>
+<li><strong>Disable Parallax:</strong> a new switch that stops the wallpaper, icons, alerts and app content from shifting as you tilt the device, on the Home Screen, the Lock Screen and in apps, without turning on Reduce Motion. It applies right away, with no respring. (#4)</li>
+<li>Excluded Apps leave both off: Fast Keyboard stays off and parallax stays on in them.</li>
+</ul>
+<p>Every option is off by default; enable the ones you want under Settings → SBTweaker.</p></section>
+<section class="release"><h3>1.5.1 <span class="muted">2026-11-20</span></h3><ul>
 <li><strong>More room for Home Screen spacing:</strong> Extra Top and Extra Bottom now go down to -200 and Extra Left and Extra Right to -160 (previously -20), in portrait and landscape. That makes room to move the icons much lower on the screen, for example. Icons never go past the screen edge: spacing stops once it reaches the edge.</li>
 </ul>
 <p>Every option is off by default; enable the ones you want under Settings → SBTweaker.</p></section>
@@ -101,12 +107,6 @@
 </ul>
 <p>Every option is off by default; enable the ones you want under Settings → SBTweaker.</p>
 <p>Note on the Dock count: choosing fewer icons than the Dock currently holds moves the extras out to the Home Screen, which is a real layout change. Turn on Save &amp; Restore Icon Layout first if you want a way back.</p></section>
-<section class="release"><h3>1.3.4 <span class="muted">2026-09-09</span></h3><ul>
-<li>Added an opt-in Spotlight option: opening a search result now dismisses Spotlight and clears its search field, so leaving the app shows the Home Screen instead of the search it was launched from.</li>
-<li>Fixed the icon layout backup leaking into the shared mobile container on roothide; the snapshot now stays inside the randomized jailbreak root.</li>
-</ul>
-<p>The Spotlight option is off by default — enable it under Settings → SBTweaker → Spotlight.</p>
-<p>Note for roothide users: the backup path fix applies to newly written snapshots. Any snapshot already saved to the old path is no longer read, so let one fresh backup be written before relying on a restore.</p></section>
 </main>
 </body>
 </html>

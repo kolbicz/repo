@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.5.2",
+    "name": "SBTweaker 1.5.2",
+    "date": "2026-12-07",
+    "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.5.2",
+    "body": "- **Fast Keyboard:** a new switch under Transitions, with its own duration (0.01–1.00 s, default 0.01 = instant). The keyboard slides in and out at that speed in every app, together with whatever the app moves along with it, such as the input bar in WhatsApp or Messages. Dragging the keyboard away still follows your finger.\n- **Disable Parallax:** a new switch that stops the wallpaper, icons, alerts and app content from shifting as you tilt the device, on the Home Screen, the Lock Screen and in apps, without turning on Reduce Motion. It applies right away, with no respring. (#4)\n- Excluded Apps leave both off: Fast Keyboard stays off and parallax stays on in them.\n\nEvery option is off by default; enable the ones you want under Settings → SBTweaker.\n"
+  },
+  {
     "version": "1.5.1",
     "name": "SBTweaker 1.5.1",
     "date": "2026-11-20",
@@ -61,12 +68,5 @@
     "date": "2026-09-16",
     "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.3.5",
     "body": "- Added an opt-in **Lock Screen Timeout** option that holds the Lock Screen awake longer before it dims and sleeps, so notifications stay readable. Applies on the next lock, no respring needed. Settings › Display & Brightness › Auto-Lock still caps the total.\n- Added opt-in portrait and landscape offsets for the Home Screen **page dots / Search indicator**, under Grid and Spacing Settings.\n- Widened the **Dock icon count to 1–8**.\n- Split **Dock spacing** into independent left and right values. An existing combined value carries over to both.\n\nEvery option is off by default; enable the ones you want under Settings → SBTweaker.\n\nNote on the Dock count: choosing fewer icons than the Dock currently holds moves the extras out to the Home Screen, which is a real layout change. Turn on Save & Restore Icon Layout first if you want a way back."
-  },
-  {
-    "version": "1.3.4",
-    "name": "SBTweaker 1.3.4",
-    "date": "2026-09-09",
-    "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.3.4",
-    "body": "- Added an opt-in Spotlight option: opening a search result now dismisses Spotlight and clears its search field, so leaving the app shows the Home Screen instead of the search it was launched from.\n- Fixed the icon layout backup leaking into the shared mobile container on roothide; the snapshot now stays inside the randomized jailbreak root.\n\nThe Spotlight option is off by default — enable it under Settings → SBTweaker → Spotlight.\n\nNote for roothide users: the backup path fix applies to newly written snapshots. Any snapshot already saved to the old path is no longer read, so let one fresh backup be written before relying on a restore."
   }
 ]

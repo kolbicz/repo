@@ -3,25 +3,25 @@ Label: kolbicz
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Fri, 20 Nov 2026 00:00:00 +0000
+Date: Mon, 07 Dec 2026 00:00:00 +0000
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Tweaks by @_kolbicz for rootless and roothide jailbreaks
 MD5Sum:
- 716d193274f65023b2fdd0d77b3b7640    12620 Packages
- 9e6db00ecd37858abe54ff7716ef6bf5     2255 Packages.gz
- b8ace512838931ced3488f393d538967     2515 Packages.bz2
- 0e2576c981f3c84af603ec259ba1712c     2152 Packages.xz
- ea1ca66dbc889a5128089b69626578dc     2109 Packages.zst
+ b269d7edc58e4f7d1c1e84cdbbaa1aab    15019 Packages
+ 85e0585410968c360bd04439b4fc436e     2480 Packages.gz
+ c30da6f8f616cee0a1c871a628e24f97     2724 Packages.bz2
+ 4102fca1432d2c8580897219b3fe80ea     2328 Packages.xz
+ fcd991967ef34615f5c0d3777cd52c48     2286 Packages.zst
 SHA1:
- b1e6360f0625fcca7cdf9974804ac49e1c05d303    12620 Packages
- e23c01f924090420a514324622de20c7381796e3     2255 Packages.gz
- 5d1b70b334d33a989731a7ca296b13f9e4660285     2515 Packages.bz2
- 5ec0ba23afed3b71dfb5a7eb0c186687bde839c8     2152 Packages.xz
- 51da4738ec28f17b01f7f1787d433507f3df7ebd     2109 Packages.zst
+ 836effee98f06633f328e3ee5b5b8c720cc977a9    15019 Packages
+ e9b835aaa89ac39e500cab0026012fed1cb0279e     2480 Packages.gz
+ 41e5a439cbaebf5a33e9122efd097dfd262c2a6b     2724 Packages.bz2
+ a82ec5a24051205c7007810444a5b2a96052dfe8     2328 Packages.xz
+ 0b5b63ef63e4119376fa2b140bd9329545b6d93d     2286 Packages.zst
 SHA256:
- d7cf44c65b193ea28db7f484bdef0f16fd2135b863cab4ea96229338736f40cf    12620 Packages
- be7fd5cba6505007138366900a7374dbec00401256b90d5eeace3d7d7a0cb846     2255 Packages.gz
- 2b7aefb5cd921297f3d8305235c3c0c17afaf18e1a7de12179baee11fd5bcb47     2515 Packages.bz2
- 6085f50bfdf56bd2a89a1c0e6cbeeed9c4aaf00eba5b723891ece2f39289a78d     2152 Packages.xz
- 9715376486d7df5b615a8eee8130f2147815e6c975f766060a7a8272bc1584a3     2109 Packages.zst
+ 4f31dcbe7f2a96bafc4c4cbda46efdc3f3693404bc38369a125a3368e921e4a8    15019 Packages
+ 5c965d2f710585e6a7a17c0c47163c5d32390901b88ee7d3a862c85fe4478b31     2480 Packages.gz
+ 244fd2aca8753e8189b3209660fa70045f7a0b9e77911ece6b3178a796a8bf09     2724 Packages.bz2
+ c6b3cdb529877640bb5303628bbcfb61ceffac7ba7e662bf455568c59182fa57     2328 Packages.xz
+ eff75c470dcb29d985d2f439e4eed72f8125f9e73b061a88adb8219b4410588b     2286 Packages.zst

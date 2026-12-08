@@ -259,3 +259,47 @@ Size: 87634
 MD5sum: c77eec2a3c7248e032d1069b4ce3494e
 SHA1: 4c4bb8489a42c9182f6c5e1a7e5771ea8944ed0a
 SHA256: da32e5beb2562f5b3a2436894ac64e8b03a77a063285535a30b6cd8799f53e86
+
+Package: cz.kolbi.sbtweaker
+Name: SBTweaker
+Description: Opt-in SpringBoard customizations for rootless and roothide jailbreaks on iOS 15 and newer: dock and Home Screen layouts, icon backup, App Library, double-tap to lock, animations, navigation slide removal in apps, and fast copy.
+Maintainer: Christoph Kolbicz
+Author: Christoph Kolbicz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.christoph.sbcustomizer, com.christoph.doubletaplock, com.christoph.noapplibrary, cz.kolbi.noslide
+Replaces: com.christoph.sbcustomizer, com.christoph.doubletaplock, com.christoph.noapplibrary, cz.kolbi.noslide
+Architecture: iphoneos-arm64
+Version: 1.5.2
+Installed-Size: 572
+Icon: https://kolbicz.github.io/repo/icons/cz.kolbi.sbtweaker.png
+Depiction: https://kolbicz.github.io/repo/depictions/cz.kolbi.sbtweaker.html
+SileoDepiction: https://kolbicz.github.io/repo/depictions/cz.kolbi.sbtweaker.json
+Homepage: https://github.com/kolbicz/SBTweaker
+Filename: debs/cz.kolbi.sbtweaker/SBTweaker-1.5.2-rootless.deb
+Size: 89064
+MD5sum: d6fddba5227e8f292bea62ace38fd7ba
+SHA1: 03ab265897e0581d948b6ae516fc17119eb9fa4c
+SHA256: f8d6e7e70f9770450e563f1ce44f94dbf66c24c11c0156164910d1fe6325feaf
+
+Package: cz.kolbi.sbtweaker
+Name: SBTweaker
+Description: Opt-in SpringBoard customizations for rootless and roothide jailbreaks on iOS 15 and newer: dock and Home Screen layouts, icon backup, App Library, double-tap to lock, animations, navigation slide removal in apps, and fast copy.
+Maintainer: Christoph Kolbicz
+Author: Christoph Kolbicz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.christoph.sbcustomizer, com.christoph.doubletaplock, com.christoph.noapplibrary, cz.kolbi.noslide
+Replaces: com.christoph.sbcustomizer, com.christoph.doubletaplock, com.christoph.noapplibrary, cz.kolbi.noslide
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Installed-Size: 572
+Icon: https://kolbicz.github.io/repo/icons/cz.kolbi.sbtweaker.png
+Depiction: https://kolbicz.github.io/repo/depictions/cz.kolbi.sbtweaker.html
+SileoDepiction: https://kolbicz.github.io/repo/depictions/cz.kolbi.sbtweaker.json
+Homepage: https://github.com/kolbicz/SBTweaker
+Filename: debs/cz.kolbi.sbtweaker/SBTweaker-1.5.2-roothide.deb
+Size: 89154
+MD5sum: 187ae2104d91a4475b56795b6e3bceb0
+SHA1: 4975a236af00653b63bb038b22ba433042b88fe5
+SHA256: 6e5f7db857ad8b3c44d08e943c1bda29d9815f9ffbcaf0894d27395b957a934d
