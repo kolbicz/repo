@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.5.3",
+    "name": "SBTweaker 1.5.3",
+    "date": "2026-12-22",
+    "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.5.3",
+    "body": "- **Dock Background:** a new switch and opacity slider. 1 is the stock look and 0 removes the background completely; the icons stay fully visible. It applies right away, with no respring. (#5)\n\nEvery option is off by default; enable the ones you want under Settings → SBTweaker.\n"
+  },
+  {
     "version": "1.5.2",
     "name": "SBTweaker 1.5.2",
     "date": "2026-12-07",
@@ -61,12 +68,5 @@
     "date": "2026-10-06",
     "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.3.6",
     "body": "- Added an opt-in **Fast Page Transitions** option under Settings › SBTweaker › Page Transitions. It speeds up the slide when an app opens a new page — a chat, a post, a settings page — and when you go back, including apps with their own transition such as WhatsApp. **Transition Duration** sets the longest the slide may take: 0.01 s is instant, 1.00 s is about stock speed. Swiping back still follows your finger, and changes apply right away, no respring needed.\n- Removed **Faster Core Animation**. Fast Page Transitions replaces it inside apps, where it usually couldn't read its setting, and its blanket disabling of implicit animations could break controls.\n\nEvery option is off by default; enable the ones you want under Settings → SBTweaker.\n"
-  },
-  {
-    "version": "1.3.5",
-    "name": "SBTweaker 1.3.5",
-    "date": "2026-09-16",
-    "url": "https://github.com/kolbicz/SBTweaker/releases/tag/v1.3.5",
-    "body": "- Added an opt-in **Lock Screen Timeout** option that holds the Lock Screen awake longer before it dims and sleeps, so notifications stay readable. Applies on the next lock, no respring needed. Settings › Display & Brightness › Auto-Lock still caps the total.\n- Added opt-in portrait and landscape offsets for the Home Screen **page dots / Search indicator**, under Grid and Spacing Settings.\n- Widened the **Dock icon count to 1–8**.\n- Split **Dock spacing** into independent left and right values. An existing combined value carries over to both.\n\nEvery option is off by default; enable the ones you want under Settings → SBTweaker.\n\nNote on the Dock count: choosing fewer icons than the Dock currently holds moves the extras out to the Home Screen, which is a real layout change. Turn on Save & Restore Icon Layout first if you want a way back."
   }
 ]
